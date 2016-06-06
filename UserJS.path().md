@@ -6,7 +6,7 @@ Variable
 ### Description
 Join the contents of ```arguments``` array by using the '/' character in order to create an url for the current domain.
 
-### Usage example
+### Example
 ```
 // Domain is www.foo.org
 var s = UserJS.path("foo", "bar");
