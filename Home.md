@@ -29,10 +29,10 @@ _(Every method is clickable in order to get argument and extended informations)_
 |  undefined  | [query](https://github.com/Dax89/UserJS/wiki/UserJS.query()) | Simple version of document.querySelector() |
 |  undefined  | [disableListeners](https://github.com/Dax89/UserJS/wiki/UserJS.disableListeners()) | Disable specific event listeners |
 |  undefined  | [clearListeners](https://github.com/Dax89/UserJS/wiki/UserJS.clearListeners()) | Remove event listeners from a specific element |
-|  undefined  | **addClass** | Adds a CSS class in a specific element |
-|  undefined  | **removeClass** | Removes a CSS class in a specific element |
-|  undefined  | **replaceClass** | Replace a CSS class in a specific element |
-|  undefined  | **overrideStyle** | Overrides the "style" attribute in a specific element |
+|  undefined  | [addClass](https://github.com/Dax89/UserJS/wiki/UserJS.addClass()) | Adds a CSS class in a specific element |
+|  undefined  | [removeClass](https://github.com/Dax89/UserJS/wiki/UserJS.removeClass()) | Removes a CSS class in a specific element |
+|  undefined  | [replaceClass](https://github.com/Dax89/UserJS/wiki/UserJS.replaceClass()) | Replace a CSS class in a specific element |
+|  undefined  | [overrideStyle](https://github.com/Dax89/UserJS/wiki/UserJS.overrideStyle()) | Overrides the "style" attribute in a specific element |
 |  undefined  | **whenReady** | Executes a callback after the page is loaded |
 |  undefined  | **hide** | Hides a specific element |
 |  undefined  | **show** | Shows a specific element |
