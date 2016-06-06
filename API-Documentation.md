@@ -19,16 +19,16 @@ _(Every method is clickable in order to get argument and extended informations)_
 ### Methods
 | Return Type |     Name     |                         Description                      |
 |:-----------:|:------------:|:--------------------------------------------------------:|
-|  undefined  | **redirect** | A simplified version of window.location.href |
-|   string    | **path** | Makes an URL using the current domain |
-|  undefined  | **capture** | Captures a group in a regular expression (if any) |
-|  undefined  | **inject** | This is the main function |
-|  undefined  | **injectCSS** | Insert an user defined CSS in the current page |
-|  undefined  | **whenClicked** | Catches a clicked element |
-|  undefined  | **whenCreated** | Catches a created element |
-|  undefined  | **query** | Simple version of document.querySelector() |
-|  undefined  | **disableListeners** | Disable specific event listeners |
-|  undefined  | **clearListeners** | Remove event listeners from a specific element |
+|  undefined  | [redirect](https://github.com/Dax89/UserJS/wiki/UserJS.redirect()) | A simplified version of window.location.href |
+|   string    | [path](https://github.com/Dax89/UserJS/wiki/UserJS.path()) | Makes an URL using the current domain |
+|  undefined  | [capture](https://github.com/Dax89/UserJS/wiki/UserJS.capture()) | Captures a group in a regular expression (if any) |
+|  undefined  | [inject](https://github.com/Dax89/UserJS/wiki/UserJS.inject()) | This is the main function |
+|  undefined  | [injectCSS](https://github.com/Dax89/UserJS/wiki/UserJS.injectCSS()) | Insert an user defined CSS in the current page |
+|  undefined  | [whenClicked](https://github.com/Dax89/UserJS/wiki/UserJS.whenClicked()) | Catches a clicked element |
+|  undefined  | [whenCreated](https://github.com/Dax89/UserJS/wiki/UserJS.whenCreated()) | Catches a created element |
+|  undefined  | [query](https://github.com/Dax89/UserJS/wiki/UserJS.query()) | Simple version of document.querySelector() |
+|  undefined  | [disableListeners](https://github.com/Dax89/UserJS/wiki/UserJS.disableListeners()) | Disable specific event listeners |
+|  undefined  | [clearListeners](https://github.com/Dax89/UserJS/wiki/UserJS.clearListeners()) | Remove event listeners from a specific element |
 |  undefined  | **addClass** | Adds a CSS class in a specific element |
 |  undefined  | **removeClass** | Removes a CSS class in a specific element |
 |  undefined  | **replaceClass** | Replace a CSS class in a specific element |
