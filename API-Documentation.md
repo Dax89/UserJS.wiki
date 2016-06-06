@@ -24,9 +24,9 @@ _(Every method is clickable in order to get argument and extended informations)_
 |  undefined  | **capture** | Captures a group in a regular expression (if any) |
 |  undefined  | **inject** | This is the main function |
 |  undefined  | **injectCSS** | Insert an user defined CSS in the current page |
-|  undefined  | **whenClicked** | Executes an user defined callbac when a specific element is clicked |
-|  undefined  | **whenCreated** | Executes an user defined callbac when a specific element is created |
-|  undefined  | **query** | "Callback supported" version of document.querySelector() |
+|  undefined  | **whenClicked** | Catches a clicked element |
+|  undefined  | **whenCreated** | Catches a created element |
+|  undefined  | **query** | Simple version of document.querySelector() |
 |  undefined  | **disableListeners** | Disable specific event listeners |
 |  undefined  | **clearListeners** | Remove event listeners from a specific element |
 |  undefined  | **addClass** | Adds a CSS class in a specific element |
