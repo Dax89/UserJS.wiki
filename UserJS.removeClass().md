@@ -5,7 +5,7 @@
 2. **classname:** The CSS class' name to be removed
 
 ### Description
-Removes a class in a element.
+Removes a class in an element.
 
 ### Return value
 None
