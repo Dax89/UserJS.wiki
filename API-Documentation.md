@@ -33,12 +33,12 @@ _(Every method is clickable in order to get argument and extended informations)_
 |  undefined  | **removeClass** | Removes a CSS class in a specific element |
 |  undefined  | **replaceClass** | Replace a CSS class in a specific element |
 |  undefined  | **overrideStyle** | Overrides the "style" attribute in a specific element |
-|  undefined  | **whenReady** | Executes an user defined callback after the page is loaded |
+|  undefined  | **whenReady** | Executes a callback after the page is loaded |
 |  undefined  | **hide** | Hides a specific element |
 |  undefined  | **show** | Shows a specific element |
 |  undefined  | **removeElement** | Removes a specific element |
 |  undefined  | **appendElement** | Inserts a new element |
 |    bool     | **isElement** | Compares an element with a CSS Selector |
-|  undefined  | **get** | Simple, callback supported version of XMLHttpRequest (GET Version) |
-|  undefined  | **post** | Simple, callback supported version of XMLHttpRequest (POST Version) |
-|  undefined  | **jsonp** | Executes a JSONP request, reply is sent to an user defined callback |
+|  undefined  | **get** | Simple version of XMLHttpRequest (GET Version) |
+|  undefined  | **post** | Simple version of XMLHttpRequest (POST Version) |
+|  undefined  | **jsonp** | Executes a JSONP request |
