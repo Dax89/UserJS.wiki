@@ -3,7 +3,7 @@ APIs are contained in UserJS file.<br/>
 <br/>
 They are implemented as plain Javascript code (no jQuery) in order to keep dependencies at minimum (currently the core library is standalone), and they are just a thin wrapper around WebAPIs.<br/>
 <br/>
-UserJS is attached as a property in [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window) and it's an instance of UserJSObject, so it's available globally.
+UserJS is attached as a property in [window object](https://developer.mozilla.org/en-US/docs/Web/API/Window) and it's an instance of ```UserJSObject```, so it's available globally.
 
 # API Reference
 Most of the UserJS methods supports uses callbacks in order to avoid duplicate if statements and reduce the code size.<br/>
