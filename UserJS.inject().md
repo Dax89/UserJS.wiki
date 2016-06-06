@@ -8,7 +8,8 @@
 5. **repeat**: Repeat ```interval``` mseconds (optional, default is ```false```)
 
 ### Description
-This is the entry point function<br/>
+This is the entry point function.<br/>
+<br/>
 If a function needs to be executed for more domains it's possible to combined it by using ```"domain1|domain2|domain3"``` string, string-regex are supported too.<br/>
 The callback doesn't return anything and has no arguments.
 
