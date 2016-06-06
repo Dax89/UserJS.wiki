@@ -16,4 +16,4 @@ console.log(s);
 ```
 
 ### Return value
-Returns a string with the combined paths
+A string with the combined paths
