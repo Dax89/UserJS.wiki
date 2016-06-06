@@ -5,7 +5,7 @@
 2. **classname:** The CSS class' name
 
 ### Description
-Adds a class in a element.
+Adds a class in an element.
 
 ### Return value
 None
